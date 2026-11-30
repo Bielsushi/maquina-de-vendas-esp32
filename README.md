@@ -28,3 +28,8 @@ Substitua `PORTA` pela porta serial da placa. O firmware foi revisado por leitur
 ## Autoria
 
 Eduardo Alves, Gabriel Batista e Vinicius Cezar.
+
+
+## Validação local
+
+Em 30 de novembro de 2026, foram conferidos o arquivo de projeto CMake, a declaração do componente e os GPIOs documentados. A tentativa de executar `idf.py build` parou antes da compilação porque o comando `idf.py` não estava disponível no ambiente. O firmware não foi gravado em uma placa e não houve teste em bancada.
